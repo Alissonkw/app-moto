@@ -1,11 +1,11 @@
-import 'package:sixam_mart_delivery/features/language/domain/models/language_model.dart';
-import 'package:sixam_mart_delivery/util/images.dart';
+import 'package:tochegando_delivery/features/language/domain/models/language_model.dart';
+import 'package:tochegando_delivery/util/images.dart';
 
 class AppConstants {
-  static const String appName = '6amMart Delivery';
+  static const String appName = 'To Chegando delivery entregador';
   static const double appVersion = 3.2; ///Flutter sdk 3.32.5
 
-  static const String baseUrl = 'https://6ammart-admin.6amtech.com';
+  static const String baseUrl = 'https://tochegandodelivery.site';
 
   static const String configUri = '/api/v1/config';
   static const String forgetPasswordUri = '/api/v1/auth/delivery-man/forgot-password';
@@ -58,20 +58,20 @@ class AppConstants {
   static const String searchConversationListUri = '/api/v1/delivery-man/message/search-list';
 
   /// Shared Key
-  static const String theme = 'sixam_mart_delivery_theme';
-  static const String token = 'sixam_mart_delivery_token';
-  static const String countryCode = 'sixam_mart_delivery_country_code';
-  static const String languageCode = 'sixam_mart_delivery_language_code';
+  static const String theme = 'tochegando_delivery_theme';
+  static const String token = 'tochegando_delivery_token';
+  static const String countryCode = 'tochegando_delivery_country_code';
+  static const String languageCode = 'tochegando_delivery_language_code';
   static const String cacheCountryCode = 'cache_country_code';
   static const String cacheLanguageCode = 'cache_language_code';
-  static const String userPassword = 'sixam_mart_delivery_user_password';
-  static const String userAddress = 'sixam_mart_delivery_user_address';
-  static const String userNumber = 'sixam_mart_delivery_user_number';
-  static const String userCountryDialCode = 'sixam_mart_delivery_user_country_dial_code';
-  static const String userCountryCode = 'sixam_mart_delivery_user_country_code';
-  static const String notification = 'sixam_mart_delivery_notification';
-  static const String notificationCount = 'sixam_mart_delivery_notification_count';
-  static const String ignoreList = 'sixam_mart_delivery_ignore_list';
+  static const String userPassword = 'tochegando_delivery_user_password';
+  static const String userAddress = 'tochegando_delivery_user_address';
+  static const String userNumber = 'tochegando_delivery_user_number';
+  static const String userCountryDialCode = 'tochegando_delivery_user_country_dial_code';
+  static const String userCountryCode = 'tochegando_delivery_user_country_code';
+  static const String notification = 'tochegando_delivery_notification';
+  static const String notificationCount = 'tochegando_delivery_notification_count';
+  static const String ignoreList = 'tochegando_delivery_ignore_list';
   static const String topic = 'all_zone_delivery_man';
   static const String zoneTopic = 'zone_topic';
   static const String vehicleWiseTopic = 'vehicle_wise_topic';
